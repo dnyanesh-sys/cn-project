@@ -1,0 +1,6 @@
+{
+  "name": "Network Traffic Analyzer",
+  "description": "Real-time network monitoring and packet metadata analysis dashboard with a Python Flask, Flask-SocketIO, and Scapy backend for Windows 10 and authorized networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
